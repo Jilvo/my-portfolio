@@ -100,7 +100,7 @@ export const SmallProjectsSection = () => {
 								<div
 									className={`
 					absolute inset-0
-					bg-gradient-to-r from-[#21262D]/0 via-[#21262D]/30 to-[#21262D]
+					bg-linear-to-r from-[#21262D]/0 via-[#21262D]/30 to-[#21262D]
 					z-10
 					`}
 								/>

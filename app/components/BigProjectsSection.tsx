@@ -124,7 +124,7 @@ export const BigProjectsSection = () => {
 										className="object-cover"
 										sizes="(max-width: 1024px) 100vw, 50vw"
 									/>
-									<div className="absolute inset-0 bg-gradient-to-b lg:bg-gradient-to-r from-[#21262D] via-transparent to-transparent"></div>
+									<div className="absolute inset-0 bg-linear-to-b lg:bg-linear-to-r from-[#21262D] via-transparent to-transparent"></div>
 								</div>
 							</div>
 						</div>
