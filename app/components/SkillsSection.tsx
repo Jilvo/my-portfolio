@@ -10,9 +10,9 @@ export const SkillsSection = () => {
 						{
 							category: 'Maîtrise Backend',
 							skills: [
-								{ name: 'Python', years: 4 },
+								{ name: 'Python', years: 6 },
 								{ name: 'Django', years: 3 },
-								{ name: 'FastAPI', years: 2 },
+								{ name: 'FastAPI', years: 4 },
 								{ name: 'Flask', years: "1" },
 								{ name: 'Java', years: "< 1" },
 								{ name: 'Spring', years: "< 1" },
@@ -39,8 +39,9 @@ export const SkillsSection = () => {
 							skills: [
 								{ name: 'Azure', years: 2 },
 								{ name: 'AWS', years: "< 1" },
-								{ name: 'Docker', years: 2 },
-								{ name: 'Gitlab CI', years: 2 },
+								{ name: 'Docker', years: 4 },
+								{ name: 'Gitlab CI', years: 4 },
+								{ name: 'Jenkins', years: 2 },
 								{ name: 'Travis CI', years: "1" },
 								{ name: 'Kubernetes', years: "< 1" },
 							],
